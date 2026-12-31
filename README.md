@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Jashanpreet! 👋
 
-<!--
-**Jashan2605-byte/Jashan2605-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student  
+🎨 Aspiring UI/UX Designer  
+💻 Learning Web Design and Front-End Development
 
-Here are some ideas to get you started:
+## About Me
+- I'm currently pursuing my Bachelor's in Computer Applications (BCA).
+- I enjoy designing website layouts, exploring colours, and creating user-friendly interfaces.
+- I'm learning UI/UX design and front-end development.
+- Currently building projects to improve my skills and grow my portfolio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Tools
+- Figma
+- HTML
+- Microsoft Office
+
+## My Projects
+### Sweet Treat Bakery – UI/UX Design
+A responsive bakery website design with desktop and mobile layouts.
+
+[View Project on GitHub](https://github.com/Jashan2605-byte/sweet-treats-bakery-ui-ux)
+
+---
+
+Thanks for visiting my profile! 😊
